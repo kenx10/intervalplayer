@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Интервальный плеер</string>
+    <string name="no_songs_found">Выберите аудио файлы</string>
+</resources>
